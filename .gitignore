@@ -1,0 +1,15 @@
+# Fichiers compilés
+bin/
+out/
+*.class
+
+# IDE
+.metadata/
+.settings/
+.idea/
+*.iml
+.vscode/
+
+# Système
+.DS_Store
+Thumbs.db
